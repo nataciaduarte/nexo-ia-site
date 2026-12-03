@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function Home() {
   const email = "nexoia.agencia.br@gmail.com";
   const contato = `mailto:${email}?subject=Diagn%C3%B3stico%20gratuito%20Nexo%20IA`;
@@ -175,6 +177,84 @@ export default function Home() {
             Nexo para levar a outros negócios as soluções que eu gostaria de ter
             tido no meu.
           </p>
+        </div>
+      </section>
+
+      {/* Projetos */}
+      <section className="bg-slate-50">
+        <div className="mx-auto max-w-6xl px-6 py-24">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            Projetos
+          </h2>
+          <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-600">
+            Um exemplo do que a Nexo constrói, inspirado na rotina do meu
+            estúdio.
+          </p>
+          <div className="mt-12 grid overflow-hidden rounded-2xl border border-slate-200 bg-white md:grid-cols-2">
+            <div className="relative aspect-[4/3] md:aspect-auto">
+              <Image
+                src="/projeto-lumi.jpg"
+                alt="Página do Estúdio Lumi Nails, projeto demonstrativo da Nexo IA"
+                fill
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="p-8 sm:p-10">
+              <span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">
+                Projeto demonstrativo
+              </span>
+              <h3 className="mt-5 text-2xl font-bold">Estúdio Lumi Nails</h3>
+              <p className="mt-1 text-slate-500">
+                Agendamento online para estúdio de unhas
+              </p>
+              <dl className="mt-8 space-y-5 leading-7 text-slate-600">
+                <div>
+                  <dt className="font-semibold text-slate-900">Problema</dt>
+                  <dd>
+                    Cada horário marcado e confirmado à mão pelo WhatsApp, as
+                    mesmas perguntas todos os dias e clientes sem resposta
+                    durante os atendimentos.
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-semibold text-slate-900">Solução</dt>
+                  <dd>
+                    Uma página onde a cliente vê preços e agenda sozinha nos
+                    horários livres, e um painel em que a profissional confirma
+                    cada cliente com a mensagem de WhatsApp já pronta.
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-semibold text-slate-900">
+                    Resultado esperado
+                  </dt>
+                  <dd>
+                    Agenda sem horário duplicado, menos tempo no celular e
+                    nenhuma cliente esperando resposta para saber se tem vaga.
+                  </dd>
+                </div>
+              </dl>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href="https://lumi-nails-demo.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-12 items-center justify-center rounded-full bg-slate-900 px-6 font-medium text-white transition-colors hover:bg-blue-600"
+                >
+                  Ver o projeto
+                </a>
+                <a
+                  href="https://lumi-nails-demo.vercel.app/painel"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-12 items-center justify-center rounded-full border border-slate-300 px-6 font-medium transition-colors hover:border-slate-900"
+                >
+                  Ver o painel da profissional
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
